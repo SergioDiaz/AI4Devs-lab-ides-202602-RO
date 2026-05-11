@@ -15,6 +15,8 @@
 # production
 **/build
 **/dist
+backend/uploads
+backend/src/tests/tmp-uploads
 
 # logs
 npm-debug.log*
